@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="https://cdn.nanos-world.com/teams/e2e0cf2c-4222-451b-86af-8d73fe8bca9d/images/1793976325_76cedc87-d70c-43a3-9768-12751cb80b15.webp" alt="NYX — Star Wars: The Old Republic" width="20%" />
+
 ### NYX™ · INFRASTRUCTURE AUTOMATION
 
 <sub>BUILD · AUTOMATE · DEPLOY</sub>
