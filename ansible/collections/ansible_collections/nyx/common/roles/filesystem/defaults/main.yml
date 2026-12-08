@@ -1,7 +1,6 @@
 ---
 nyx_filesystem_directories:
   - /etc/nyx
-  - /etc/nyx/compose
   - /var/lib/nyx
 
 nyx_filesystem_owner: root
