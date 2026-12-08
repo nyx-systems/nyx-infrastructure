@@ -1,0 +1,18 @@
+---
+namespace: nyx
+name: common
+version: "0.1.0"
+readme: README.md
+
+authors:
+  - eymen
+
+description: Common Linux automation for NYX infrastructure.
+
+dependencies: {}
+
+tags:
+  - linux
+  - infrastructure
+
+repository: https://github.com/nyx-systems/nyx-infrastructure
